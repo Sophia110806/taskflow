@@ -6,8 +6,8 @@
 
 ## Submission Links
 
-- **Deployment:** _(add Vercel URL here)_
-- **GitHub Repo:** _(add repo URL here)_
+- **Deployment:** https://taskflow-opa0s26bz-sophia110806s-projects.vercel.app/
+- **GitHub Repo:** https://github.com/Sophia110806/taskflow
 
 ---
 
